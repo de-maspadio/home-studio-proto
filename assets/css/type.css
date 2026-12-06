@@ -1,0 +1,12 @@
+@charset "UTF-8";
+/* type.css — архетип шрифта «modern» (Tenor Sans + Onest).
+   Генерируется build.py из theme.fonts. Меняются только переменные. */
+:root {
+  --font-display: "Tenor Sans", "Georgia", system-ui, sans-serif;
+  --font-text: "Onest", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+  --display-weight: 400;
+  --display-ls: 0.012em;
+  --display-lh: 1.02;
+  --display-italic: normal;
+  --display-boost: 0.96;
+}
